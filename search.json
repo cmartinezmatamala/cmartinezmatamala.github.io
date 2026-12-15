@@ -7,6 +7,13 @@
     "text": "This section is dedicated to open-source statistical software, reusable R code and reproducible research in the social sciences and public administration."
   },
   {
+    "objectID": "software.html#featured-software-project",
+    "href": "software.html#featured-software-project",
+    "title": "R Software",
+    "section": "Featured Software Project",
+    "text": "Featured Software Project\nUnder Development | Initiated December 2026DataCertRSecondary Data Harmonization and Certification in RAn experimental R package for reproducible integration, harmonization, validation and computational certification of secondary data from surveys, administrative records and institutional sources.Planned capabilities: data profiling, integration, longitudinal data management, documented validation checks and reproducible reporting.Author: Carlos Martínez Matamala.Certification refers to documented computational checks, not external accreditation. No public release is announced."
+  },
+  {
     "objectID": "software.html#software-and-resources",
     "href": "software.html#software-and-resources",
     "title": "R Software",
@@ -39,7 +46,7 @@
     "href": "index.html#research-interests",
     "title": "Carlos Martínez Matamala",
     "section": "Research Interests",
-    "text": "Research Interests\n\n\n\n\nPublic Administration\nState capacity and public policy.\n\n\n\n\n\nDigital Governance\nArtificial intelligence, transparency, and open data.\n\n\n\n\n\nPolitical Sociology\nPublic opinion and electoral behavior.\n\n\n\n\n\nQuantitative Methods\nApplied statistics and computational social science.\n\n\n\n\n\nPublic Finance\nFiscal autonomy and subnational governments.\n\n\n\n\n\nOpen Science\nR programming, research software, and reproducibility."
+    "text": "Research Interests\n\n\n\n\nPublic Administration\nState capacity and public policy.\n\n\n\n\n\nDigital Governance\nArtificial intelligence, transparency, and open data.\n\n\n\n\n\nPolitical Sociology\nPublic opinion and electoral behavior.\n\n\n\n\n\nQuantitative Methods\nApplied statistics and computational social science.\n\n\n\n\n\nPublic Finance\nFiscal autonomy and subnational governments.\n\n\n\n\n\nOpen Science\nR programming, research software, and reproducibility.\n\n\n\n\n\nLabour Markets and Social Inequality\nEmployment, wage inequality and labour market segmentation."
   },
   {
     "objectID": "index.html#open-science-1",
@@ -47,6 +54,13 @@
     "title": "Carlos Martínez Matamala",
     "section": "Open Science",
     "text": "Open Science\nPublications · R Software · Open Data · Open Source Software"
+  },
+  {
+    "objectID": "index.html#software-in-development",
+    "href": "index.html#software-in-development",
+    "title": "Carlos Martínez Matamala",
+    "section": "Software in Development",
+    "text": "Software in Development\nDataCertR — an R package for reproducible secondary data harmonization and computational auditing."
   },
   {
     "objectID": "blog.html",
@@ -91,6 +105,13 @@
     "text": "Public Data Sources\nA directory of institutional websites and data portals relevant to quantitative research. Access conditions and reuse permissions vary by source.\n\n\n\nSource\nResearch applications\n\n\n\n\nDIPRES\nPublic budgets and expenditure\n\n\nSINIM\nMunicipal indicators and finance\n\n\nINE Chile\nPopulation, employment and official statistics\n\n\nCEP\nPublic opinion surveys\n\n\nLatinobarómetro\nComparative public opinion in Latin America\n\n\nCouncil for Transparency\nTransparency and access to public information"
   },
   {
+    "objectID": "datos.html#labour-market-and-socioeconomic-data",
+    "href": "datos.html#labour-market-and-socioeconomic-data",
+    "title": "Open Data",
+    "section": "Labour Market and Socioeconomic Data",
+    "text": "Labour Market and Socioeconomic Data\nInstitutional portals and data resources. Availability, access conditions and reuse permissions vary. Some links lead to institutional homepages rather than direct downloads.\n\n\n\nSource\nResearch applications\n\n\n\n\nENE\nEmployment, unemployment and informality\n\n\nESI\nLabour income\n\n\nCASEN\nEmployment and socioeconomic inequality\n\n\nEPS\nEmployment and pension trajectories\n\n\nENCLA\nEmployment conditions and labour relations\n\n\nENUT\nPaid and unpaid work\n\n\nUnemployment Insurance Statistics\nFormal employment and unemployment insurance\n\n\nCentral Bank BDE\nMacroeconomic indicators\n\n\nILOSTAT\nInternational labour statistics\n\n\nOECD Data Explorer\nComparative labour indicators\n\n\nCEPALSTAT\nLatin American labour and inequality indicators\n\n\nSIMEL\nLabour market indicators"
+  },
+  {
     "objectID": "datos.html#reproducibility-and-data-access",
     "href": "datos.html#reproducibility-and-data-access",
     "title": "Open Data",
@@ -109,7 +130,7 @@
     "href": "investigacion.html#research-areas",
     "title": "Research",
     "section": "Research Areas",
-    "text": "Research Areas\n\nPublic AdministrationState capacity, public management, public policy and institutional development.\nDigital GovernanceArtificial intelligence, algorithmic governance, transparency and open government.\nPolitical SociologyPolitical behavior, social stratification, public opinion and electoral processes.\nQuantitative MethodsApplied statistics, statistical modeling and computational social science.\nPublic FinanceMunicipal finance, fiscal autonomy and public expenditure.\nOpen ScienceReproducible research, R programming and open-source research tools."
+    "text": "Research Areas\n\nPublic AdministrationState capacity, public management, public policy and institutional development.\nDigital GovernanceArtificial intelligence, algorithmic governance, transparency and open government.\nPolitical SociologyPolitical behavior, social stratification, public opinion and electoral processes.\nQuantitative MethodsApplied statistics, statistical modeling and computational social science.\nPublic FinanceMunicipal finance, fiscal autonomy and public expenditure.\nOpen ScienceReproducible research, R programming and open-source research tools.\nLabour Markets and Social InequalityEmployment informality, wage inequality, job precariousness and territorial disparities."
   },
   {
     "objectID": "investigacion.html#current-research-projects",
@@ -117,6 +138,20 @@
     "title": "Research",
     "section": "Current Research Projects",
     "text": "Current Research Projects\nThe following projects are ongoing. Descriptions outline their scope rather than unpublished findings.\n\nManuscript in preparationOpen Government Data in ChileExamines institutional conditions associated with open government data practices in Chile.Approach: Longitudinal secondary data analysis\nManuscript in preparationArtificial Intelligence Adoption in Public AdministrationStudies institutional capacities associated with the adoption of artificial intelligence in public organizations.Approach: Quantitative institutional analysis\nManuscript in preparationDigital Professionalization and State CapacityExplores the relationship between digital professionalization and institutional capacities in the Chilean public sector.Approach: Longitudinal institutional analysis\nResearch in progressMunicipal Transparency in ChileExamines patterns of transparency across Chilean municipalities.Approach: Comparative quantitative analysis\nResearch in progressAlgorithmic GovernanceStudies governance arrangements and accountability in public-sector algorithmic systems.Approach: Analysis of public records\nResearch in progressMunicipal Fiscal AutonomyExamines persistence and mobility in municipal fiscal autonomy over time.Approach: Longitudinal analysis"
+  },
+  {
+    "objectID": "investigacion.html#planned-labour-market-research",
+    "href": "investigacion.html#planned-labour-market-research",
+    "title": "Research",
+    "section": "Planned Labour Market Research",
+    "text": "Planned Labour Market Research\nProvisional titles and methods; data coverage and feasibility remain subject to assessment.\n\nPlanned ResearchLabour Market Segmentation and Informality in Chile: A Longitudinal Analysis of Socio-Structural DeterminantsProposed approach: ENE; survey-weighted logistic regression.\nPlanned ResearchEducational Credentials and Wage Inequality in Chile: A Quantile Regression AnalysisProposed approach: ESI; quantile regression.\nPlanned ResearchPatterns of Employment Precariousness in Chile: A Latent Class ApproachProposed approach: ENE or CASEN; latent class analysis.\nPlanned ResearchTerritorial Inequalities and the Persistence of Regional Unemployment in ChileProposed approach: ENE; panel and spatial analysis.\nPlanned ResearchEconomic Cycles, Government Changes and Labour Market Performance in ChileProposed approach: ENE and Central Bank; time-series and intervention analysis."
+  },
+  {
+    "objectID": "investigacion.html#methodological-development",
+    "href": "investigacion.html#methodological-development",
+    "title": "Research",
+    "section": "Methodological Development",
+    "text": "Methodological Development\nDataCertR is an R package under development for reproducible secondary data preparation, harmonization and computational auditing."
   },
   {
     "objectID": "investigacion.html#research-approach",
