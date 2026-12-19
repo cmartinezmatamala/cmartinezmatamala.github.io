@@ -7,11 +7,11 @@
     "text": "This section is dedicated to open-source statistical software, reusable R code and reproducible research in the social sciences and public administration."
   },
   {
-    "objectID": "software.html#featured-software-project",
-    "href": "software.html#featured-software-project",
+    "objectID": "software.html#research-software-projects",
+    "href": "software.html#research-software-projects",
     "title": "R Software",
-    "section": "Featured Software Project",
-    "text": "Featured Software Project\nUnder Development | Initiated December 2026DataCertRSecondary Data Harmonization and Certification in RAn experimental R package for reproducible integration, harmonization, validation and computational certification of secondary data from surveys, administrative records and institutional sources.Planned capabilities: data profiling, integration, longitudinal data management, documented validation checks and reproducible reporting.Author: Carlos Martínez Matamala.Certification refers to documented computational checks, not external accreditation. No public release is announced."
+    "section": "Research Software Projects",
+    "text": "Research Software Projects\n\n\n\nVersion 0.1.0 | Submitted to CRAN | Review pending\nDataCertR\nSecondary Data Harmonization and Certification in R\nAn R package for preparing, linking, harmonizing, validating and auditing secondary data from surveys, administrative records and institutional sources. It supports reproducible workflows, traceability and documented computational checks.\nDevelopment milestones\n60 documented public functions.Previously recorded test coverage: 93.26%.58 of 58 comparative checks passed.Local R CMD check --as-cran: 0 errors, 0 warnings and 1 note (New submission).PDF reference manual generated.\nSubmitted to CRAN on 18 December 2026. Acceptance and publication on CRAN have not yet been confirmed. No Zenodo DOI is currently confirmed.\nCertification refers to documented computational checks, not external accreditation.\nAuthor: Carlos Martínez Matamala.\n GitHub repository\n\n\n\n\nUnder development | Initiated December 2026\nGovDataR\nGovernment and Public Sector Data Integration in R\nAn R package in development for identifying, accessing, harmonizing, integrating and validating public-sector data, with an initial focus on Chile and a comparative assessment of international sources.\nPlanned domains include public finance, public administration, open government, transparency, territorial indicators and socioeconomic statistics.\nDevelopment milestones\nInitial project structure: 13 of 13 structural checks passed.Computational inventory: 26,115 R packages screened; 3,023 initial candidates identified for assessment.Bibliographic review and pilot integration design in progress.\nData access, API validation, integration routines and public documentation remain under development. No public release, CRAN submission or DOI is announced.\nAuthor: Carlos Martínez Matamala."
   },
   {
     "objectID": "software.html#software-and-resources",
@@ -56,11 +56,11 @@
     "text": "Open Science\nPublications · R Software · Open Data · Open Source Software"
   },
   {
-    "objectID": "index.html#software-in-development",
-    "href": "index.html#software-in-development",
+    "objectID": "index.html#research-software",
+    "href": "index.html#research-software",
     "title": "Carlos Martínez Matamala",
-    "section": "Software in Development",
-    "text": "Software in Development\nDataCertR — an R package for reproducible secondary data harmonization and computational auditing."
+    "section": "Research Software",
+    "text": "Research Software\n\nDataCertR — Secondary data harmonization, validation and computational auditing in R. Version 0.1.0 submitted to CRAN; review pending.\nGovDataR — R package in development for the integration and validation of public-sector data, initially focused on Chile, with international sources under evaluation."
   },
   {
     "objectID": "blog.html",
@@ -112,6 +112,13 @@
     "text": "Labour Market and Socioeconomic Data\nInstitutional portals and data resources. Availability, access conditions and reuse permissions vary. Some links lead to institutional homepages rather than direct downloads.\n\n\n\nSource\nResearch applications\n\n\n\n\nENE\nEmployment, unemployment and informality\n\n\nESI\nLabour income\n\n\nCASEN\nEmployment and socioeconomic inequality\n\n\nEPS\nEmployment and pension trajectories\n\n\nENCLA\nEmployment conditions and labour relations\n\n\nENUT\nPaid and unpaid work\n\n\nUnemployment Insurance Statistics\nFormal employment and unemployment insurance\n\n\nCentral Bank BDE\nMacroeconomic indicators\n\n\nILOSTAT\nInternational labour statistics\n\n\nOECD Data Explorer\nComparative labour indicators\n\n\nCEPALSTAT\nLatin American labour and inequality indicators\n\n\nSIMEL\nLabour market indicators"
   },
   {
+    "objectID": "datos.html#data-access-and-quality-tools",
+    "href": "datos.html#data-access-and-quality-tools",
+    "title": "Open Data",
+    "section": "Data Access and Quality Tools",
+    "text": "Data Access and Quality Tools\nDataCertR supports computational assessment and reproducible preparation of secondary data. GovDataR is being developed to facilitate access to and integration of public-sector data. These projects do not change the access conditions or reuse permissions of the original sources."
+  },
+  {
     "objectID": "datos.html#reproducibility-and-data-access",
     "href": "datos.html#reproducibility-and-data-access",
     "title": "Open Data",
@@ -151,7 +158,7 @@
     "href": "investigacion.html#methodological-development",
     "title": "Research",
     "section": "Methodological Development",
-    "text": "Methodological Development\nDataCertR is an R package under development for reproducible secondary data preparation, harmonization and computational auditing."
+    "text": "Methodological Development\nDataCertR supports documented secondary data preparation, harmonization, linkage, validation and computational auditing. Version 0.1.0 has been submitted to CRAN and is awaiting review.\nGovDataR investigates how public-sector datasets can be accessed, integrated and validated through reproducible R workflows. The first implementation focuses on Chile, with an assessment of international data sources. The project is currently in development.\nThe projects address complementary problems: DataCertR focuses on data quality, traceability and computational assessment; GovDataR focuses on public-sector data access and integration."
   },
   {
     "objectID": "investigacion.html#research-approach",
